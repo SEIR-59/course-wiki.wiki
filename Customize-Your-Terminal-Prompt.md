@@ -12,6 +12,7 @@ _(you’ll do this once, and then edit this file anytime you wish to add or chan
 ### 1. Open that newly created file in the editor of your choice
 * _if you have installed the ‘code’ command through VSCode, you can type_ `code .zshrc`
 ### 2. Add the text below to the file:
+_it should live on it's own line, as should all future customizations_
 `PROMPT=''`
 ### 3. Between the quotes, type what you want your prompt to display
 **Accepted input**
