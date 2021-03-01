@@ -6,6 +6,7 @@
 * [How to Link Your Page in the Sidebar](https://help.github.com/articles/adding-links-to-wikis/)
 
 ### Course How TO-s
+* [[How to Submit Homework]]
 * [[How to Ask for Help]]
 * [[New Computer Setup]]
 * [[Ethernet Setup]]
