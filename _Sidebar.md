@@ -45,4 +45,5 @@
 * [[Podcasts and Screencasts]]
 
 ### Student Pages
+* [[Customize Your Terminal Prompt]]
 * [Add your own!]
