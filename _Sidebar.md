@@ -11,9 +11,11 @@
 * [[New Computer Setup]]
 * [[Ethernet Setup]]
 * [[Initial Git Setup]]
+* [[Install Ruby and Rails on Windows]]
+
+### Deploy!
 * [[Deploy to GitHub Pages]]
 * [[Deploy MERN Stack to Heroku]]
-* [[Install Ruby and Rails on Windows]]
 * [[Deploy Rails and PostgreSQL to Heroku]]
 
 ### Cheat Sheets
