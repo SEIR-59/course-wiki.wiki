@@ -12,7 +12,7 @@ _(you’ll do this once, and then edit this file anytime you wish to add or chan
 ### 1. Open that newly created file in the editor of your choice
 * _if you have installed the ‘code’ command through VSCode, you can type_ `code .zshrc`
 ### 2. Add the text below to the file*:
-`PROMPT=''`
+`PROMPT=" "`
 
 _*it should live on it's own line, as should all future customizations_
 
@@ -22,7 +22,8 @@ _*it should live on it's own line, as should all future customizations_
 * % flags: insert any combination of the following data
   * %n - $USERNAME
   * %m - The hostname up to the first ‘.’
-  * %. - Current directory
+  * %. - Current directory (only the folder you are currently in)
+  * %~ - displays the full directory, and if you are in your user folder, displays ~ instead of username
 ### 4. SAVE your .zshrc file
 
 To see your changes, open a new Terminal window/tab.
@@ -36,8 +37,13 @@ The prompt line in the `.zshrc` file should read `PROMPT='%./: '`
 
 **Which will make your prompt appear as follows:**
 
-`Desktop/: `
+"Desktop/: "
 
-There are more fun things you can do with colors and ALIASs, and more. Click through the source link below for more information.
+## Advanced Settings
 
-_source: [https://medium.com/dev-genius/customize-the-macos-terminal-zsh-4cb387e4f447](https://medium.com/dev-genius/customize-the-macos-terminal-zsh-4cb387e4f447)_
+### Colors
+Wrap the text you wish to color with %F{123} and %f (where '123' is a 3 digit RGB which you can find [here](https://upload.wikimedia.org/wikipedia/commons/1/15/Xterm_256color_chart.svg)
+  * Example: to display the current directory as red: `%F{088}%~%f`
+
+## Sources
+[http://zsh.sourceforge.net/Doc/Release/Prompt-Expansion.html](http://zsh.sourceforge.net/Doc/Release/Prompt-Expansion.html)_
