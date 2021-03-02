@@ -19,7 +19,7 @@ _*it should live on it's own line, as should all future customizations_
 ### 3. Between the quotes, type what you want your prompt to display
 **Accepted input**
 * text (WYSIWYG): will output the text as written
-* % flags: insert any combination of the following data
+* % flags: insert any combination of the following data (for more, check the source links below)
   * %n - $USERNAME
   * %m - The hostname up to the first ‘.’
   * %. - Current directory (only the folder you are currently in)
