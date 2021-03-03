@@ -28,7 +28,7 @@ Work on your homework in the cloned repo on your desktop for that particular day
 
 * To submit your homework after you have followed all the commit prompts
   1. commit it on your local Git repo
-  2. push it to your repo on Github. 
+  2. push it to your repo on Github Enterprise aka git.generalassemb.ly (for brevity we will refer to this as GitHub for the remainder of this document). 
   
 The overall process looks like this: in the root folder of your class repo you will run the following commands:
 
@@ -73,8 +73,7 @@ Terminal output will look like this:
 
 ![git_push_2](https://i.imgur.com/iDt0ZkS.png)
 
-- Now your folders and files should appear in your repo on Github. 
-
+- Now your folders and files should appear in your repo on Github.  
 
 ## 5. Submit via Google Form
 
