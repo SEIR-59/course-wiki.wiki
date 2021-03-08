@@ -46,4 +46,5 @@
 
 ### Student Pages
 * [[Customize Your Terminal Prompt]]
+* [[JavaScript Vocabulary]]
 * [Add your own!]
