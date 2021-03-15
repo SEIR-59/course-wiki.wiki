@@ -69,4 +69,5 @@ In the example above, the `.get()` method is defined inside the scope of `getSec
 For (a lot) more information, click through the source for this definition.
 ***
 ### Sources
+**Callback:** [https://developer.mozilla.org/en-US/docs/Glossary/Callback_function](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)
 **Closure:** [https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36#.6xq65f6f5](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36#.6xq65f6f5)
