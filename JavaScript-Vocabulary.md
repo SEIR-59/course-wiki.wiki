@@ -11,8 +11,8 @@ A **callback function** is a function passed into another function as an argumen
 Here is a quick example:
 
     function greeting(name) {
-    alert('Hello ' + name);
-    }
+      alert('Hello ' + name);
+      }
     
     function processUserInput(callback) {
       var name = prompt('Please enter your name.');
