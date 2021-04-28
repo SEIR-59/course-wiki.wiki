@@ -24,7 +24,7 @@
     yarn add express
     yarn global add nodemon
     ```
-## Set up server.js
+## Setup server.js
 
 ```js
 const express = require('express');
