@@ -1,4 +1,4 @@
-# Express Project Setup
+# Express App Setup
 
 ## Setup structure and dependencies
 
