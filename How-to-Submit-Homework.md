@@ -1,6 +1,6 @@
 # Homework Submission Guide 
 
-[Homework submission Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdX0ZLUuiAgusabQ0aydqvVIsbYnLkoRZyH8Wm4uDXNEv-tEA/viewform?usp=sf_link)
+[Homework submission Google Form]()
 
 You will receive homework every evening at about 4:50pm EST -- please have it submitted for grading by 9:00am EST the next morning! Sometimes there will be too much homework to complete, and sometimes you might just get stuck and not get everything done, and that's totally okay. 
 
@@ -77,7 +77,7 @@ Terminal output will look like this:
 
 ## 5. Submit via Google Form
 
-Your homework is submitted via [this Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdX0ZLUuiAgusabQ0aydqvVIsbYnLkoRZyH8Wm4uDXNEv-tEA/viewform?usp=sf_link).
+Your homework is submitted via [this Google Form]().
 
 
 We want to hear about your wins, struggles, and comments to help us grade assignment and to help address any sources of confusion. If you submit an incomplete assignment but leave us notes about what you struggled with, we are much more likely to mark as complete.
