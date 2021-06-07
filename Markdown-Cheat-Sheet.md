@@ -128,6 +128,6 @@ e.g.:
 ![dog developer](http://i1.kym-cdn.com/photos/images/original/000/234/765/b7e.jpg)
 
 
-###Resources
+### Resources
 
 Read the [original markdown docs](http://daringfireball.net/projects/markdown/syntax), and then take a look at the [github flavored markdown docs](https://help.github.com/articles/github-flavored-markdown/).
