@@ -3,3 +3,5 @@
 # Welcome to the SEIR Wiki!
 
 Here you can find a plethora of resources and guides to help aid you through your development journey. To use the wiki, you can simply navigate through the pages by using the sidebar navigation.
+
+Feel free to contribute content and pages to the Wiki.
