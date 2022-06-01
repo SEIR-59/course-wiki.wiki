@@ -47,4 +47,4 @@
 ### Student Pages
 * [[Customize Your Terminal Prompt]]
 * [[JavaScript Vocabulary]]
-* [[ Unit 1 Glossary ]
+* [[ Unit 1 Glossary ]]
