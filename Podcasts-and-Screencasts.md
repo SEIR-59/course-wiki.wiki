@@ -19,6 +19,8 @@
 
 ## General Programming
 #### _Podcasts_
+- [SyntaxFM](https://syntax.fm/)
+- [LadyBug](https://www.ladybug.dev/) 
 - [Reboot](http://rebootshow.fm/)
 - [Changelog: on open source](https://changelog.com/)
 - [CodeNewbie: Stories from people on their coding journey](http://www.codenewbie.org/podcast)
