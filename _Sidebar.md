@@ -46,6 +46,9 @@
 
 ### Student Pages
 * [[Customize Your Terminal Prompt]]
+
+### Glossaries
+* [MDN Glossary](https://developer.mozilla.org/en-US/docs/Glossary)
 * [[JavaScript Vocabulary]]
 * [[ Unit 1 Glossary ]]
 * [[ Unit 2 Glossary ]] 
