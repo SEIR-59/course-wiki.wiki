@@ -48,3 +48,4 @@
 * [[Customize Your Terminal Prompt]]
 * [[JavaScript Vocabulary]]
 * [[ Unit 1 Glossary ]]
+* [[ Unit 2 Glossary ]] 
