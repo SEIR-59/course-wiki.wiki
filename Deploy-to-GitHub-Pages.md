@@ -1,17 +1,18 @@
 ## [Github Pages Walkthrough](https://help.github.com/articles/creating-project-pages-manually/)
 
-```
+---
 
 Before moving forward, 
-check your code to see if your files (.css or .js) are nested in a different folder than your .html 
-The way you link your src= is important!
+check your code to see if your files ( .css or .js ) are nested in a different folder than your .html 
+The way you link your **src = ""** is important!
 
-Don't do this:
-src = "/js/script.js"
-
-Do this:
-src = "js/scripts.js"
-
+**Incorrect:** <br />
+`src = "/js/script.js"`
+<br />
+<br />
+**Correct:**<br />
+`src = "js/scripts.js"`<br />
+<br />
 
 ```
 $ cd your_repository
