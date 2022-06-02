@@ -16,6 +16,9 @@
 
 [For Windows](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
 
+[For Linux](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf)
+* Note: Shortcuts can vary based on your current Linux distributon.
+
 #### To edit the default shortcuts
 - Pull down menu: `Code` -> `Preferences` -> `Keyboard Shortcuts`
 
