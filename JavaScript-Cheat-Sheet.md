@@ -15,8 +15,29 @@ console.log(typeof variable);
 - Array ([])
 - Object({})
 
-## Operators
 
+
+## Event Listeners 
+1. Document / Window Events
+load
+resize
+scroll
+unload
+2. Mouse Events
+click
+dblclick
+mouseenter
+mouseleave
+3. Key Events
+keypress
+keydown
+keyup
+4. Form Events
+submit
+change
+focus
+
+## Operators
 ### Math
 - \+ = Addition
 - \- = Subtraction
