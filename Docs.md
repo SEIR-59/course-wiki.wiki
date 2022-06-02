@@ -1,5 +1,5 @@
 #### JavaScript
-- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/]JavaScrip)
+- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [Vanilla JS](http://vanilla-js.com/)
 - [jQuery](https://api.jquery.com/)
 - [EJS](http://ejs.co)
