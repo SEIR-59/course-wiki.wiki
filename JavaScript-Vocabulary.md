@@ -72,3 +72,19 @@ For (a lot) more information, click through the source for this definition.
 **Callback:** [https://developer.mozilla.org/en-US/docs/Glossary/Callback_function](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)
 
 **Closure:** [https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36#.6xq65f6f5](https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36#.6xq65f6f5)
+
+## Invoking a Function
+
+Invoking a function is when we write out a function with its clappers so that it can execute right away.
+
+###Example:
+```JS
+
+//define function
+function sum(a,b) {
+  return a + b;
+}
+
+// now to execute it we will invoke by passing arguments. if the function does not have parameters then we don't need to add arguments:
+sum(9,3) // 12
+```
