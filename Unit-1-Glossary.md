@@ -56,7 +56,7 @@ function sayHello(){
 btn.addEventListener('click', sayHello)
 ```
 
-# Recursion
+## Recursion
 
 Recursion is when a function calls itself from within.
 
