@@ -29,3 +29,20 @@ function sayHello(){
 // below, we are adding an event listener on a button and the event listener is referencing our sayHello function. So, now, when we click the button, the sayHello function will be invoked.
 btn.addEventListener('click', sayHello)
 ```
+
+# Recursion
+
+Recursion is when a function calls itself from within.
+
+```js
+function recursion(){
+  if (condition) {
+  //Code to execute
+  recursion();
+  // Function called within itself after condition is met
+} else {
+  return;
+  // Breaking recursion loop
+}
+```
+
