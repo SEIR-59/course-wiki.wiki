@@ -37,7 +37,7 @@ Recursion is when a function calls itself from within.
 ```js
 function recursion(){
   if (condition) {
-  //Code to execute
+  // Code to execute
   recursion();
   // Function called within itself after condition is met
 } else {
