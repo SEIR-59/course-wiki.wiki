@@ -17,6 +17,22 @@ function sayWord(word){
 sayWord("hello"); // "hello"
 ```
 
+
+
+## Default (or Optional) Parameters
+
+We can define parameters that will default to a pre-determined value if the function is called without passing them in.
+
+```js
+function sayWord(word = ‘hello’){
+   console.log(word);
+}
+
+sayWord(‘goodbye’); // “goodbye”
+sayWord(‘bonjour’); // “bonjour”
+sayWord(); // “hello” 
+```
+
 ## Function Reference 
 
 When we pass a function as an argument for another function.
@@ -44,5 +60,4 @@ function recursion(){
   return;
   // Breaking recursion loop
 }
-```
 
