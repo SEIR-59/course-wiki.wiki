@@ -38,7 +38,7 @@
 
 * [Flexbox walkthrough](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
 
-
+* [CSS tutorials](https://www.w3schools.com/css/)
 
 ## UI / Design Inspiration
 
