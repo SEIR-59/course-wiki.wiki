@@ -21,7 +21,7 @@ sayWord("hello"); // "hello"
 
 ## Default (or Optional) Parameters
 
-We can define parameters that will default to a pre-determined value if the function is called without passing them in.
+We can define parameters that will default to pre-determined values if the function is called without passing them in.
 
 ```js
 function sayWord(word = ‘hello’){
