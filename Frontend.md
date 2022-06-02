@@ -1,5 +1,3 @@
-# Front End
-
 The questions you'll answer here span across all parts of the front end. Some of
 them are trivia, others are short-answer.
 
