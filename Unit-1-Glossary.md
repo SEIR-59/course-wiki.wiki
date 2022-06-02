@@ -16,3 +16,16 @@ function sayWord(word){
 // in the function invocation below, the string "hello" is the argument
 sayWord("hello"); // "hello"
 ```
+
+## Function Reference 
+
+When we pass a function as an argument for another function.
+
+```js
+function sayHello(){
+  console.log("hello world!");
+}
+
+// below, we are adding an event listener on a button that references our sayHello() function. 
+btn.addEventListener('click', sayHello)
+```
