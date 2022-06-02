@@ -95,7 +95,7 @@ duplicate([1,2,3,4,5]); // [1,2,3,4,5,1,2,3,4,5]
   * What are the pros and cons of immutability?
   * How can you achieve immutability in your own code?
 * Explain the difference between synchronous and asynchronous functions.  
-_ANSWER: Synchronous functions run in a sequence, so one piece of code can only run after the previous piece of code is finished. Asynchronous functions can run in parallel to other code, or in the background of our program. _ 
+_ANSWER: Synchronous functions run in a sequence, so one piece of code can only run after the previous piece of code is finished. Asynchronous functions can run in parallel to other code, or in the background of our program._  
 _source: https://www.30secondsofcode.org/articles/s/javascript-sync-async_
 * What is event loop?
   * What is the difference between call stack and task queue?
