@@ -33,6 +33,16 @@ sayWord(‘bonjour’); // “bonjour”
 sayWord(); // “hello” 
 ```
 
+## For Loop
+
+When a block of code is executed a particular number of times.
+
+```js
+for (let i = 0; i < 10; i++) {
+  console.log(i)
+}
+```
+
 ## Function Reference 
 
 When we pass a function as an argument for another function.
