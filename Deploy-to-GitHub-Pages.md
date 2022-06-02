@@ -13,6 +13,7 @@ The way you link your **src = ""** is important!
 **Correct:**<br />
 `src = "js/scripts.js"`<br />
 <br />
+
 ---
 ```
 $ cd your_repository
