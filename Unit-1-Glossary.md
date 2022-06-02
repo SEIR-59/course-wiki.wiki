@@ -26,6 +26,6 @@ function sayHello(){
   console.log("hello world!");
 }
 
-// below, we are adding an event listener on a button that references our sayHello() function. 
+// below, we are adding an event listener on a button and the event listener is referencing our sayHello function. So, now, when we click the button, the sayHello function will be invoked.
 btn.addEventListener('click', sayHello)
 ```
