@@ -50,8 +50,8 @@
 | **git commit -m** [_"message"_] | commit changes and include a message describing commit |
 | **git log** | display timeline |
 | **git diff** [_path/to/file_] | show tracked but unstaged changes |
-| **git push origin master** | send changes to remote repository (push to gitHub) |
-| **git pull upstream master** | get latest changes from a remote repository |
+| **git push origin main** | send changes to remote repository (push to gitHub) |
+| **git pull upstream main** | get latest changes from a remote repository |
 
 ## NPM Commands
 
