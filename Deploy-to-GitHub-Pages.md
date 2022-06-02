@@ -5,10 +5,10 @@ Before moving forward, double check your code to see if your files (.css, .js, a
 The way you link your **src= " "** is important!
 
 Don't do this:
-![incorrect](https://user-images.githubusercontent.com/52808679/171737574-b896d04f-29b1-49fd-8150-2d2f91465403.png)
+**src = "/js/script.js"**
 
 Do this:
-![correct](https://user-images.githubusercontent.com/52808679/171737666-405031d1-d393-4cb6-b9e6-a10082ffbd53.png)
+**src = "js/scripts.js"**
 
 ```
 $ cd your_repository
