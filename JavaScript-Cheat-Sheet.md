@@ -48,7 +48,7 @@ console.log(typeof variable);
 
 ### Other Operators
 - expression ? true : false = Ternary Operator
-- typeof variabel = typeof Operator
+- typeof variable = typeof Operator
 - delete object.property = Delete Operator to delete properties from an object
 - value in array = in operator for arrays returns true if value is in the array
 - key in object = in operator for objects returns true if property is in object
