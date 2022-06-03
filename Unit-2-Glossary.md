@@ -6,6 +6,8 @@ _*If you aren't familiar with markdown editing, click the ? in the toolbar above
 
 ## AJAX
 
+## API
+
 ## Component Architecture
 
 ## Fetch
