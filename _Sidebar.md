@@ -52,6 +52,7 @@
 * [[JavaScript Vocabulary]]
 * [[ Unit 1 Glossary ]]
 * [[ Unit 2 Glossary ]] 
+* [[ React Hooks ]]
 
 ### Interview Questions
 * [[ Frontend ]]
